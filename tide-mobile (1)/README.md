@@ -1,19 +1,18 @@
-# tide-mobile
+# Flutter Task Manager
 
-A new Flutter project created with FlutLab - https://flutlab.io
+A task manager application built using Flutter and Dart.
 
-## Getting Started
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Add tasks
+- Mark tasks as complete
+- Custom UI theme
+- Responsive design
 
-- https://flutter.dev/docs/get-started/codelab
-- https://flutter.dev/docs/cookbook
+## Demo Video
 
-For help getting started with Flutter, view our
-https://flutter.dev/docs, which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+See the uploaded demo video in this repository.
 
-## Getting Started: FlutLab - Flutter Online IDE
+## Author
 
-- How to use FlutLab? Please, view our https://flutlab.io/docs
-- Join the discussion and conversation on https://flutlab.io/residents
+Joana Dinit
